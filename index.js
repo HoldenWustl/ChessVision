@@ -301,7 +301,7 @@ async function getBestMove(fenWithTurn, maxDepth) {
 const STARTING_FEN_PIECES = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR";
 
 (async () => {
-  const url = process.argv[2] || "https://www.chess.com/play/online";
+  const url = process.argv[2] || "https://www.chessplay.ai";
   const browser = await puppeteer.launch({ headless: false, defaultViewport: null });
   const [page] = await browser.pages();
   console.log("Opening:", url);
