@@ -1,19 +1,18 @@
 {
-  "name": "chessvision",
-  "version": "2.5.0",
-  "main": "index.js",
+  "name": "chessplay-gambit",
+  "version": "3.0.0",
+  "private": true,
   "scripts": {
-    "start": "node index.js https://www.chessplay.ai/play",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node index.js",
+    "check": "node index.js --check",
+    "test": "node index.js --test",
+    "setup": "node setup.js",
+    "examples": "node engine-test.cjs",
+    "set-password": "node gate.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "dependencies": {
-    "chess.js": "^1.4.0",
-    "puppeteer": "^24.26.1",
-    "puppeteer-extra": "^3.3.6",
-    "puppeteer-extra-plugin-stealth": "^2.11.2"
+    "puppeteer": "24.26.1",
+    "chess.js": "1.4.0",
+    "stockfish": "17.1.0"
   }
 }
