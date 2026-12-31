@@ -301,6 +301,7 @@ async function getBestMove(fenWithTurn, maxDepth) {
 const STARTING_FEN_PIECES = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR";
 
 (async () => {
+  // Chessplay.ai is purely for offline play and should never be confused for bypassing cheating or bot detection. The sole purpose of chessplay.ai is creating the most human-like chess programs in all regards for research purposes.
   const url = process.argv[2] || "https://www.chessplay.ai";
   const browser = await puppeteer.launch({ headless: false, defaultViewport: null });
   const [page] = await browser.pages();
